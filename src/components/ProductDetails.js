@@ -1,57 +1,43 @@
-import React, { useState,useEffect } from 'react';
-import { useParams } from 'react-router-dom';
-import { useNavigate } from 'react-router-dom';
+import React, { useEffect } from "react";
+import { useNavigate, useParams } from "react-router-dom";
+import { useSelector, useDispatch } from "react-redux";
+import { addToCart } from "../redux/store/slice/cartSlice";
+import { fetchProductById } from "../redux/store/slice/ProductSlice";
 
-import  { useContext } from "react";
-import { CartContext } from "../context/CartContext";
+export default function ProductDetails(props) {
+  const {id} = useParams();
+  const navigate = useNavigate();
+  
+  
+  const dispatch = useDispatch();
 
+  const { selectedProduct, inProgress, error } = useSelector(
+    (state) => state.products
+  );
 
-export default function ProductDetails() {
- const { addToCart } = useContext(CartContext);
+  useEffect(() => {
+    dispatch(fetchProductById(id));
+  }, [dispatch, id]);
 
-//   const isInCart = cart.some((item) => item.id === produc.id);
- const navigate=useNavigate();
-    const params=useParams();
-    const prodId=params.productId;
-    const [product, setProduct] = useState({});
-    function LoadProductsById() {// function for load products using useEffect
-      console.log("loadproducts");
-      
-      fetch('https://fakestoreapi.com/products/ '+prodId).then((response)=>{
-        response.json().then((data)=>
-        {
-         setProduct(data);
-        })
-    .catch(error=>{
-            console.log(error);
-        })
-    })
-        .catch(error=>{
-            console.log(error);
-        })
-    }
-   
-    useEffect(LoadProductsById,[prodId]);
-     const handleAddToCart = (product) => {
-    addToCart(product);
-    navigate("/cart"); // Navigate to cart page
-  };
+  if (inProgress) return <p>Loading product...</p>;
+  if (error) return <p>{error}</p>;
+  if (!selectedProduct) return <p>Product not found.</p>;
+
   return (
-    <div className='container' style={{width:'100%',height:'1000px',alignItems:'center',marginTop:'50px',marginLeft:'150px'}}>
-        <div>
-     <img src={product.image} style={{height:'250px' ,width:'150px',marginBottom:'20px'}} alt="..."/></div>
-    <h3>{[product.title]}</h3>
-     <div className="card-text"style={{marginTop:'20px',marginBottom:'20px'}}>{product.catagory}</div>
-       <div className="card-text">{product.description} </div>
-        <div className="card-text"  style={{marginTop:'20px',fontWeight:'bold',marginBottom:'30px'}}>Rs.{product.price}</div>
-        
-      
-           <button onClick={() => handleAddToCart(product)}  className="btn btn-warning"> addToCart</button>
-            
-        </div>
-      
-       
-
-    
-  ) 
+    <div className="container" style={{width: "100%",
+        height: "800px"}}>
+          
+      <h2>{selectedProduct.title}</h2>
+      <div><img src={selectedProduct.image} style={{height:'250px' ,width:'150px',marginBottom:'20px'}} alt="..."/></div>
+      <p><strong>Price:</strong> ${selectedProduct.price}</p>
+      <p>{selectedProduct.description}</p>
+      <button
+  onClick={() => {
+    dispatch(addToCart(selectedProduct)); // add product to cart
+    navigate("/Cart"); // go to cart page
+  }}>
+        Add to Cart
+      </button>
+    </div>
+  );
 }

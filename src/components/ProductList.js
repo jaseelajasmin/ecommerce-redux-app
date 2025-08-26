@@ -1,63 +1,20 @@
-
-
-//import classNames from "classnames";
-
-import React from "react";
+// ProductsList.jsx
+import React, { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { fetchNewProducts } from "../redux/store/slice/ProductSlice";
 import ProductCard from "./ProductCard";
-import { useEffect,useState } from "react";
 
+export default function ProductsList() {
+  const dispatch = useDispatch();
+  const { newProducts, inProgress, error } = useSelector(
+    (state) => state.products
+  );
 
-const ProductList = (props) => {
-  const searchtext=props.searchtext;
-  const [productList,setProductList]=useState([]);
-  //const [catagories,setCatagoryList]=useState([]);
+  useEffect(() => {
+    dispatch(fetchNewProducts());
+  }, [dispatch]);
 
-  function LoadProductsBySearchText() {// function for load products using useEffect
-  console.log("loadproducts");
-  
-  fetch('https://fakestoreapi.com/products').then((response)=>{
-    response.json().then((data)=>
-    {
-setProductList(data);
-    })})}
-//   function LoadCatagoriesByProduct() {
-//     console.log("load catagories");
-//     fetch('https://fakestoreapi.com/products/categories').then((response)=>{
-//       response.json().then((data)=>{
-//       setCatagoryList(data);})
-//     })
-    
-//   }
-
-  
- 
-//useEffect(LoadCatagoriesByProduct,[]); 
-useEffect(LoadProductsBySearchText,[searchtext]);//array is not empty..so it loads function with seach product
-// const [brands,setBrands]=useState([]);
-// function storeBrands(brandlist){
-//   if(brandlist != null && brandlist != undefined){
-// setBrands(brandlist);
-//   }
-  
-// }
-  
-
-
-
-// const products=props.products;
- //const FilteredProducts=products.filter((p)=>{
-//return p.title.toLowerCase().includes(searchtext)})
- 
-          
-//  <FilterContext.Provider value={{
-//   catagories:catagories,
-//   brands:brands,
-//   saveBrands:storeBrands
-// }
-  
-// }> 
-return(
-
+  return (
     <div className="container"
       style={{
         //backgroundColor: props.bgcolor,
@@ -70,18 +27,13 @@ return(
         flex: "1",
         flexWrap: "wrap",
         boxShadow:"5px"
-      }}
-    >
+      }}>
 
-
-
-        
-       {productList.map((p) => {
-        return <ProductCard product={p} />;
-      })} 
-    
+     {!inProgress && !error && 
+  newProducts.map((p) => (
+    <ProductCard key={p.id} product={p} />
+  ))
+}
     </div>
-      
-  );}
-
-export default ProductList;
+  );
+}

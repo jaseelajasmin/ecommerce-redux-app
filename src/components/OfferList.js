@@ -3,20 +3,20 @@ import OfferCard from "./OfferCard";
 
 const OfferList = () => {
   var prodcts = 
-  [
+   [
     {
       id: 1,
       title: "50% off for cothing. Buy 1 get 2",
       
         
-      image1: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg",
+      image1: "https://images.pexels.com/photos/6347892/pexels-photo-6347892.jpeg",
       
        image2:
-        "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+        "https://images.pexels.com/photos/6616649/pexels-photo-6616649.jpeg",
         
-        image3: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg",
+        image3: "https://images.pexels.com/photos/8311884/pexels-photo-8311884.jpeg",
         
-        image4: "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg",
+        image4: "https://images.pexels.com/photos/8274720/pexels-photo-8274720.jpeg",
         
       
     },
@@ -26,10 +26,10 @@ const OfferList = () => {
       title:
         "75% off on Womens jwellery,come and collect now",
      
-      image1: "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
-      image2: "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_.jpg",
-      image3: "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_.jpg",
-      image4: "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_.jpg"
+      image1: "https://tse1.mm.bing.net/th/id/OIP._LJCxM7DHjYlwcdhConzDgHaE8?w=1200&h=800&rs=1&pid=ImgDetMain&o=7&rm=3",
+      image2: "https://i.etsystatic.com/15494388/r/il/ef830b/1859861239/il_fullxfull.1859861239_6i2g.jpg",
+      image3: "https://images.pexels.com/photos/248077/pexels-photo-248077.jpeg",
+      image4: "https://i.etsystatic.com/15494388/r/il/ef830b/1859861239/il_fullxfull.1859861239_6i2g.jpg"
      
     },
     
@@ -37,20 +37,20 @@ const OfferList = () => {
       id: 3,
       title: "Your favorite choice on Electronics,Buy 1 and get 2 ",
       
-      image1: "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_.jpg",
-      image2: "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_.jpg",
-      image3: "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_.jpg",
-      image4: "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_.jpg",
+      image1: "https://images.pexels.com/photos/341523/pexels-photo-341523.jpeg",
+      image2: "https://www.tpstech.in/cdn/shop/products/Acer_ET221Q_21.5_Inch_Monitor_From_The_Peripheral_Store_04_800x.jpg?v=1614343504",
+      image3: "https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg",
+      image4: "https://www.tpstech.in/cdn/shop/products/Acer_ET221Q_21.5_Inch_Monitor_From_The_Peripheral_Store_04_800x.jpg?v=1614343504",
     },
     
     {
       id: 4,
       title: "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
      
-      image1: "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_.jpg",
-      image2: "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_.jpg",
-       image3: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_.jpg",
-       image4: "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_.jpg"
+      image1: "https://www.lifewire.com/thmb/ZSq0cJSYUscFYaSBtWJ4jHai06E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Acer_SB220Q_Monitor_01LW4061369_6_Final_Horiz-cda109c444464d4384aee081cff3443b.jpg",
+      image2: "https://tse1.mm.bing.net/th/id/OIP.W1PYH-EJxJDzdNtx9fxvgQHaHa?pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3",
+       image3: "https://tse1.mm.bing.net/th/id/OIP.W1PYH-EJxJDzdNtx9fxvgQHaHa?pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3",
+       image4: "https://www.tpstech.in/cdn/shop/products/Acer_ET221Q_21.5_Inch_Monitor_From_The_Peripheral_Store_04_800x.jpg?v=1614343504"
 
   
     },
@@ -59,10 +59,10 @@ const OfferList = () => {
       id:5,
       title: "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
       
-      image1: "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2.jpg",
-      image2: "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_.jpg",
-      image3: "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_.jpg",
-      image4: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_.jpg"
+      image1: "https://www.therange.co.uk/_m5/9/4/1643975761_12_3670.jpg",
+      image2: "https://tse1.mm.bing.net/th/id/OIP.CGisT0Dq1P5G0DsH60G_lQHaHa?w=900&h=900&rs=1&pid=ImgDetMain&o=7&rm=3",
+      image3: "https://tse1.mm.bing.net/th/id/OIP.BzEFUYJ858mIFX05XW0b0gHaKY?rs=1&pid=ImgDetMain&o=7&rm=3",
+      image4: "https://media.fundis.net/media/image/19/34/be/HV_Polo_Jacke_Damen_HVPChampion_FS22_Regenjacke_dark-berry_2_600x600.jpg"
 
 
      
@@ -81,10 +81,10 @@ const OfferList = () => {
       id:7,
       title: "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
       
-      image1: "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2.jpg",
-      image2: "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_.jpg",
-      image3: "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_.jpg",
-      image4: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_.jpg"
+      image1: "https://www.therange.co.uk/_m5/9/4/1643975761_12_3670.jpg",
+      image2: "https://tse1.mm.bing.net/th/id/OIP.CGisT0Dq1P5G0DsH60G_lQHaHa?w=900&h=900&rs=1&pid=ImgDetMain&o=7&rm=3",
+      image3: "https://tse1.mm.bing.net/th/id/OIP.BzEFUYJ858mIFX05XW0b0gHaKY?rs=1&pid=ImgDetMain&o=7&rm=3",
+      image4: "https://media.fundis.net/media/image/19/34/be/HV_Polo_Jacke_Damen_HVPChampion_FS22_Regenjacke_dark-berry_2_600x600.jpg"
 
 
      
@@ -94,11 +94,16 @@ const OfferList = () => {
       title: "50% off for cothing. Buy 1 get 2",
       
         
-      image1: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg",
+       
+      image1: "https://images.pexels.com/photos/6347892/pexels-photo-6347892.jpeg",
+      
        image2:
-        "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
-        image3: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg",
-        image4: "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg"
+        "https://images.pexels.com/photos/6616649/pexels-photo-6616649.jpeg",
+        
+        image3: "https://images.pexels.com/photos/8311884/pexels-photo-8311884.jpeg",
+        
+        image4: "https://images.pexels.com/photos/8274720/pexels-photo-8274720.jpeg",
+        
       
     }
     

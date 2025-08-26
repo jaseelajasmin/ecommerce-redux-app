@@ -1,7 +1,7 @@
 
 import React from 'react';
 import './header.css';
-import { NavLink,Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import img from '../Assets/images/logo4.jpg';
 
 

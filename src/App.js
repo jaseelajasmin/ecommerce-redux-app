@@ -7,7 +7,7 @@ import Home from './screens/Home';
 import Contact from './screens/Contact';
 import About from './screens/About';
 import ProductList from './components/ProductList';
-import Cart from './screens/Cart';
+import Cart from './components/Cart';
 import ProductDetails from './components/ProductDetails';
 import PageNotFound from './screens/PageNotFound';
 
@@ -21,7 +21,7 @@ function App() {
          <Route path="/About" element= {<About />} />
          <Route path='/ProductList' element={<ProductList />}/>
           <Route path="/Cart" element= {<Cart />} />
-          <Route path='/ProductList/:productId' element={<ProductDetails/>}/>
+          <Route path='/ProductList/:id' element={<ProductDetails/>}/>
  <Route path="*" element={<PageNotFound/>}/>
 
         
